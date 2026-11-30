@@ -432,9 +432,9 @@ textarea.finput{min-height:72px;resize:vertical}
 }
 html,body,input,select,textarea,button{font-family:var(--f)}
 body{font-size:15px}
-.flag-warn{color:#F0C35A}.flag-star{background:#3a2f12;color:#F0C35A;border-color:#5a4a1a}
-.tb-need,.st-pending{color:#F0C35A}.tb-qual,.st-active{color:#7fb8ee}.tb-btc,.st-done{color:#b9aef7}
-.st-approved,.tb-ret{color:#5DCAA5}.st-rejected{color:#F28B7C}
+.flag-warn{color:var(--amber)}.flag-star{background:#3a2f12;color:var(--amber);border-color:#5a4a1a}
+.tb-need,.st-pending{color:var(--amber)}.tb-qual,.st-active{color:#7fb8ee}.tb-btc,.st-done{color:#b9aef7}
+.st-approved,.tb-ret{color:var(--green-d)}.st-rejected{color:#F28B7C}
 .pd-toggle.active-yes{border-color:#1D9E75}.pd-toggle.active-no{border-color:#7a3a3a}
 .act-del{border-color:#7a3a3a}.act-del:hover{background:#5a2a2e}
 .vtbl tbody tr:hover td{background:var(--b50)}
@@ -446,7 +446,7 @@ body{font-size:15px}
 .sb-add-btn{background:var(--rads);}
 .sb-item-icon{display:flex;align-items:center;justify-content:center}
 .sb-item-icon svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:rgba(255,255,255,.65)}
-.sb-item.active .sb-item-icon svg{color:#5DCAA5}
+.sb-item.active .sb-item-icon svg{color:var(--green-d)}
 .sb-item.active{background:var(--sidebar-active);border-color:rgba(93,202,165,.25)}
 .topbar{background:#0a1424;border-bottom:1px solid var(--b200)}
 .notice-btn,.notice-dropdown{background:var(--surface)}
@@ -454,8 +454,8 @@ body{font-size:15px}
 .metrics-panel{background:#0a1424;border:1px solid var(--b200)}
 .metric-card{background:var(--surface);border:1px solid var(--b200)}
 .metric-card.clickable:hover{background:var(--b100)}
-.metric-num{color:#5DCAA5}
-.chip.active{background:#10332e;color:#5DCAA5;border-color:#1D9E75}
+.metric-num{color:var(--green-d)}
+.chip.active{background:#10332e;color:var(--green-d);border-color:#1D9E75}
 .chip.active.ahkf{background:#12304a;color:#7fb8ee;border-color:#2A5C9A}
 .hero-search:focus,.finput:focus{box-shadow:0 0 0 3px rgba(29,158,117,.18)}
 .finput::placeholder,.hero-search::placeholder{color:#5f7596}
@@ -476,7 +476,7 @@ select.finput option{background:#14243f;color:#e6edf7}
 .choice-btn:hover{background:#18305a;border-color:#1D9E75}
 .choice-btn.accent-login{background:#10332e;border-color:#1D9E75}
 .choice-btn.accent-login:hover{background:#13403a}
-.choice-btn-icon{background:#173a4a!important;color:#5DCAA5}
+.choice-btn-icon{background:#173a4a!important;color:var(--green-d)}
 .choice-btn-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .choice-btn-title{font-size:17px;font-weight:700}
 .choice-btn-sub{font-size:13px;color:#8aa0bf}
@@ -496,15 +496,15 @@ select.finput option{background:#14243f;color:#e6edf7}
 .mw-tile.hot{border-color:#1D9E75}
 .mw-tile-l{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--b400)}
 .mw-tile-n{font-size:30px;font-weight:700;margin-top:4px;color:var(--b900);line-height:1.1}
-.mw-tile.hot .mw-tile-n{color:#5DCAA5}.mw-tile.warn .mw-tile-n{color:#F28B7C}
+.mw-tile.hot .mw-tile-n{color:var(--green-d)}.mw-tile.warn .mw-tile-n{color:#F28B7C}
 .mw-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .mw-tab{padding:7px 15px;border-radius:20px;border:1px solid var(--b300);background:transparent;color:var(--b500);font-size:13px;cursor:pointer;font-family:var(--f);font-weight:600}
 .mw-tab:hover{border-color:var(--b400);color:var(--b800)}
-.mw-tab.on{background:#10332e;border-color:#1D9E75;color:#5DCAA5}
+.mw-tab.on{background:#10332e;border-color:#1D9E75;color:var(--green-d)}
 .mw-list{background:var(--surface);border:1px solid var(--b200);border-radius:var(--r12);padding:2px 16px}
 .mw-item{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--b200);cursor:pointer}
 .mw-item:first-child{border-top:none}
-.mw-item:hover .mw-item-title{color:#5DCAA5}
+.mw-item:hover .mw-item-title{color:var(--green-d)}
 .mw-bar{width:4px;align-self:stretch;border-radius:2px;flex-shrink:0}
 .mw-bar.ok{background:#1D9E75}.mw-bar.soon{background:#E0A93B}.mw-bar.late{background:#F28B7C}.mw-bar.idle{background:var(--b300)}
 .mw-item-main{flex:1;min-width:0}
@@ -514,7 +514,7 @@ select.finput option{background:#14243f;color:#e6edf7}
 .mw-prog i{flex:1;height:5px;border-radius:3px;background:var(--b200)}
 .mw-prog i.d{background:#1D9E75}.mw-prog i.c{background:#5DCAA5}
 .mw-pill{display:inline-block;padding:3px 10px;border-radius:12px;font-size:11.5px;font-weight:700;white-space:nowrap}
-.mw-pill.late{background:#3d1f22;color:#F28B7C}.mw-pill.soon{background:#3a2f12;color:#F0C35A}.mw-pill.ok{background:#0f3a2e;color:#5DCAA5}.mw-pill.idle{background:var(--b100);color:var(--b500)}
+.mw-pill.late{background:#3d1f22;color:#F28B7C}.mw-pill.soon{background:#3a2f12;color:var(--amber)}.mw-pill.ok{background:#0f3a2e;color:var(--green-d)}.mw-pill.idle{background:var(--b100);color:var(--b500)}
 .mw-cta{padding:8px 16px;border-radius:8px;background:#1D9E75;color:#fff;font-size:13px;font-weight:700;white-space:nowrap}
 .mw-cta.alt{background:transparent;border:1px solid var(--b300);color:var(--b700)}
 .mw-ent{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11px;font-weight:700;margin-left:6px;vertical-align:1px}
@@ -531,15 +531,15 @@ select.finput option{background:#14243f;color:#e6edf7}
 .tr-num{font-size:18px;font-weight:700;color:var(--b900)}
 .tr-meta{font-size:12.5px;color:var(--b400);margin-top:2px}
 .tr-with{margin:12px 0 4px;font-size:14px;color:var(--b700)}
-.tr-with b{color:#5DCAA5}
+.tr-with b{color:var(--green-d)}
 .tr-steps{display:flex;margin:14px 0 6px;overflow-x:auto;padding-bottom:4px}
 .tr-step{flex:1;min-width:70px;text-align:center;position:relative;font-size:11px;color:var(--b400)}
 .tr-step::before{content:'';position:absolute;top:9px;left:-50%;width:100%;height:2px;background:var(--b200)}
 .tr-step:first-child::before{display:none}
 .tr-dot{width:20px;height:20px;border-radius:50%;background:var(--b100);border:2px solid var(--b300);margin:0 auto 6px;position:relative;z-index:1;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff}
 .tr-step.done .tr-dot{background:#1D9E75;border-color:#1D9E75}.tr-step.done::before{background:#1D9E75}
-.tr-step.cur .tr-dot{background:#14243f;border-color:#5DCAA5;box-shadow:0 0 0 4px rgba(93,202,165,.18)}.tr-step.cur::before{background:#1D9E75}
-.tr-step.cur,.tr-step.done{color:var(--b700)}.tr-step.cur{font-weight:700;color:#5DCAA5}
+.tr-step.cur .tr-dot{background:#14243f;border-color:var(--green-d);box-shadow:0 0 0 4px rgba(93,202,165,.18)}.tr-step.cur::before{background:#1D9E75}
+.tr-step.cur,.tr-step.done{color:var(--b700)}.tr-step.cur{font-weight:700;color:var(--green-d)}
 .tr-step.bad .tr-dot{background:#8a2f35;border-color:#F28B7C}.tr-step.bad{color:#F28B7C}
 .tr-det{margin-top:10px;border-top:1px solid var(--b200);padding-top:8px}
 .tr-det summary{cursor:pointer;font-size:13px;color:var(--b500);font-weight:600;padding:4px 0}
@@ -548,7 +548,7 @@ select.finput option{background:#14243f;color:#e6edf7}
 .code-input{text-align:center;font-size:22px!important;letter-spacing:4px;font-family:Consolas,monospace!important;text-transform:uppercase}
 .code-box{background:#0f3a2e;border:1px solid #1D9E75;border-radius:12px;padding:16px;margin:14px auto;max-width:360px}
 .code-box-l{font-size:11px;letter-spacing:.1em;color:#8aa0bf}
-.code-box-v{font-size:30px;font-weight:700;letter-spacing:4px;color:#5DCAA5;font-family:Consolas,monospace}
+.code-box-v{font-size:30px;font-weight:700;letter-spacing:4px;color:var(--green-d);font-family:Consolas,monospace}
 
 /* ══ EMAIL CONFIRM PAGE ══ */
 .act-card{max-width:680px;width:100%;margin:0 auto;text-align:left}
@@ -559,7 +559,7 @@ select.finput option{background:#14243f;color:#e6edf7}
 .act-kv span{color:var(--b400)}.act-kv b{color:var(--b900)}
 .act-choice{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
 .act-opt{padding:12px;text-align:center;border-radius:10px;border:1.5px solid var(--b300);cursor:pointer;font-weight:700;color:var(--b600)}
-.act-opt.on-approve{border-color:#1D9E75;background:#0f3a2e;color:#5DCAA5}
+.act-opt.on-approve{border-color:#1D9E75;background:#0f3a2e;color:var(--green-d)}
 .act-opt.on-reject{border-color:#F28B7C;background:#3d1f22;color:#F28B7C}
 
 /* ══ LANDING — SPLIT SCREEN ══ */
@@ -569,7 +569,7 @@ select.finput option{background:#14243f;color:#e6edf7}
 .lp-brand .landing-brand-mark img{width:100%!important;height:100%!important;object-fit:cover;filter:none!important}
 .lp-title{font-size:44px;font-weight:700;color:#fff;line-height:1.08;letter-spacing:-.5px}
 .lp-sub{font-size:18px;color:#8aa0bf;margin-top:10px}
-.lp-by{font-size:13px;color:#5DCAA5;margin-top:34px}
+.lp-by{font-size:13px;color:var(--green-d);margin-top:34px}
 .lp-main{flex:1;min-width:0;background:#0a1424;overflow-y:auto;padding:44px 40px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;justify-content:safe center}
 .lp-brand .landing-brand-mark{align-self:flex-start}
 .lp-main>.landing-panel,.lp-main>.landing-tabs{margin-left:auto;margin-right:auto}
@@ -633,7 +633,7 @@ select.finput option{background:#14243f;color:#e6edf7}
 .prh-chip{font-size:12px;font-weight:700;padding:5px 12px;border-radius:20px;white-space:nowrap}
 .ent-rads{background:rgba(123,31,46,.35);color:#ffb3bf;border:1px solid rgba(255,140,160,.35)}
 .ent-ahkf{background:rgba(42,92,154,.35);color:#a9cdf5;border:1px solid rgba(120,170,230,.4)}
-.c-ceo{background:rgba(29,158,117,.18);color:#5DCAA5;border:1px solid rgba(93,202,165,.4)}
+.c-ceo{background:rgba(29,158,117,.18);color:var(--green-d);border:1px solid rgba(93,202,165,.4)}
 .prh-grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .prh-c{padding:14px 24px;border-right:1px solid var(--b200);border-bottom:1px solid var(--b200);min-width:0}
 .prh-c:nth-child(4n){border-right:none}
@@ -641,7 +641,7 @@ select.finput option{background:#14243f;color:#e6edf7}
 .prh-k{font-size:11px;color:var(--b400);text-transform:uppercase;letter-spacing:.7px;margin-bottom:4px;font-weight:700}
 .prh-v{font-size:15px;color:#fff;font-weight:600;word-break:break-word}
 .prh-v small{display:block;font-size:12px;color:var(--b400);font-weight:400;margin-top:1px}
-.prh-amt{color:#5DCAA5;font-size:18px}.prh-due{color:#F0C35A}
+.prh-amt{color:var(--green-d);font-size:18px}.prh-due{color:var(--amber)}
 .prh-just{padding:14px 24px;border-top:1px solid var(--b200);background:rgba(255,255,255,.02)}
 .prh-just p{margin:4px 0 0;font-size:14px;line-height:1.55;color:var(--b600)}
 @media(max-width:760px){.prh-grid{grid-template-columns:repeat(2,1fr)}.prh-c:nth-child(4n){border-right:1px solid var(--b200)}.prh-c:nth-child(2n){border-right:none}.prh-grid .prh-c:nth-last-child(-n+4){border-bottom:1px solid var(--b200)}.prh-grid .prh-c:nth-last-child(-n+2){border-bottom:none}}
@@ -679,12 +679,32 @@ select.finput option{background:#14243f;color:#e6edf7}
 .gs-row:hover{background:rgba(255,255,255,.06)}
 .gs-no{font-weight:700;color:#fff;font-size:13px;white-space:nowrap}
 .gs-meta{font-size:12px;color:var(--b400);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
-.gs-st{font-size:11px;color:#F0C35A;white-space:nowrap}
+.gs-st{font-size:11px;color:var(--amber);white-space:nowrap}
 .gs-empty{padding:16px;text-align:center;color:var(--b400);font-size:13px}
 @media(max-width:900px){.gsearch{order:5;flex:1 1 100%;max-width:none;margin:8px 0 0}.gs-drop{min-width:0}}
+
+/* ── Light theme (toggle) ── */
+html[data-theme="light"]{
+  --rads:#0F7B5C; --rads-d:#0B5E46; --rads-l:#DDF4EC; --rads-m:#1D9E75;
+  --ahkf:#2A5C9A; --ahkf-d:#1A3A5C; --ahkf-l:#E3EEF9; --ahkf-m:#2A5C9A;
+  --canvas:#EEF3F8; --surface:#FFFFFF;
+  --b50:#F7F9FC;--b100:#EDF1F7;--b200:#DCE4EF;--b300:#C3CFE0;--b400:#6F829E;--b500:#566A87;--b600:#3F536F;--b700:#2B3E58;--b800:#1B2B42;--b900:#0F1B2E;
+  --green:#0F8F6A;--green-l:#D7F3E8;--green-d:#0B7A57;
+  --amber:#A86A0B;--amber-l:#FFF1CC;
+  --sky:#2B7BC4;--sky-l:#DCEBFA;
+  --violet:#6D5BD0;--violet-l:#E8E4FB;
+  --rose:#C0392B;--rose-l:#FDE3E1;
+  --teal:#0B7A57;
+  --shadow-sm:0 1px 3px rgba(15,27,46,.10),0 1px 2px rgba(15,27,46,.06);
+}
+html[data-theme="light"] .modal,html[data-theme="light"] .table-shell,html[data-theme="light"] .rec-card{box-shadow:var(--shadow-sm)}
+#themeFab{position:fixed;right:16px;bottom:16px;z-index:100001;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--b300);background:var(--surface);color:var(--b800);font-size:18px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}
+#themeFab:hover{border-color:var(--rads)}
 </style>
+<script>try{var __t=localStorage.getItem('portalTheme');if(__t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
 </head>
 <body>
+<button id="themeFab" type="button" onclick="toggleTheme()" title="Switch Light / Dark Theme" aria-label="Switch theme">☀</button>
 
 <div id="globalLoadingBar"></div>
 
@@ -751,9 +771,9 @@ select.finput option{background:#14243f;color:#e6edf7}
       <button class="tb-btn primary" style="width:100%;padding:11px;font-size:14px" id="trackSearchBtn" onclick="doTrackSearch()">View My Requests</button>
       <div style="text-align:center;margin-top:12px;font-size:13px;color:var(--b400)">
         Forgot your PIN?<br>
-        <a href="#" id="trackResendLink" onclick="event.preventDefault();doTrackResend()" style="color:#5DCAA5;font-weight:700">Email me my PIN</a>
+        <a href="#" id="trackResendLink" onclick="event.preventDefault();doTrackResend()" style="color:var(--green-d);font-weight:700">Email me my PIN</a>
       </div>
-      <div id="trackResendMsg" style="display:none;margin-top:10px;text-align:center;font-size:13px;color:#5DCAA5"></div>
+      <div id="trackResendMsg" style="display:none;margin-top:10px;text-align:center;font-size:13px;color:var(--green-d)"></div>
     </div>
     <div id="trackResultsCard" style="display:none"></div>
   </div>
@@ -959,6 +979,7 @@ select.finput option{background:#14243f;color:#e6edf7}
       <div class="sb-co" id="sbCo" style="display:none"><span class="sb-co-dot" id="sbCoDot"></span><span id="sbCoName">—</span><button id="sbCoSwitch" onclick="switchCompany()">Switch</button></div>
     </div>
     <button class="sb-add-btn" id="sbAddVendorBtn" onclick="openAdd()">＋ Add Vendor</button>
+    <button class="sb-add-btn" id="themeSbBtn" style="background:transparent;border:1.5px solid rgba(255,255,255,.15);margin-top:6px" onclick="toggleTheme()">Switch To Light Theme</button>
     <button class="sb-add-btn" style="background:transparent;border:1.5px solid rgba(255,255,255,.15);margin-top:6px" onclick="openChangePasswordForm()">Change Password</button>
     <button class="sb-add-btn" style="background:transparent;border:1.5px solid rgba(255,255,255,.15);margin-top:6px" onclick="doLogout()">Log out</button>
   </div>
@@ -2494,7 +2515,7 @@ function renderTrackResults(prs, email){
       return `<div class="tr-step ${cls}"><div class="tr-dot">${dot}</div>${nm}</div>`;
     }).join('');
     const row = (l,r)=>`<div class="tr-row"><span>${l}</span><span style="color:var(--b400);white-space:nowrap">${r}</span></div>`;
-    const approvalRows = pr.approvals.map(a=>row(`<b>${stageLabel(a.stage)}</b> — ${escHtml(a.actorName)}: <span style="font-weight:700;color:${a.action==='Approve'?'#5DCAA5':a.action==='Reject'?'#F28B7C':'#F0C35A'}">${actionLabel(a.action)}</span>${a.comments?`<div style="font-size:12px;color:var(--b400)">&ldquo;${escHtml(a.comments)}&rdquo;</div>`:''}`, fmtDate(a.timestamp))).join('');
+    const approvalRows = pr.approvals.map(a=>row(`<b>${stageLabel(a.stage)}</b> — ${escHtml(a.actorName)}: <span style="font-weight:700;color:${a.action==='Approve'?'#5DCAA5':a.action==='Reject'?'#F28B7C':'var(--amber)'}">${actionLabel(a.action)}</span>${a.comments?`<div style="font-size:12px;color:var(--b400)">&ldquo;${escHtml(a.comments)}&rdquo;</div>`:''}`, fmtDate(a.timestamp))).join('');
     const poRows = pr.pos.map(po=>row(`${escHtml(po.poNumber)} — ${escHtml(po.vendorName)}`, escHtml(po.status))).join('');
     const prqRows = pr.prqs.map(pq=>row(escHtml(pq.prqNumber), escHtml(pq.status)+(pq.paidDate?' — Paid '+fmtDate(pq.paidDate):''))).join('');
     const ent = pr.entity||'RADS';
@@ -2893,6 +2914,17 @@ function applyBootstrap(data){
 }
 function safeParse(s,d){ try{ return s?JSON.parse(s):d; }catch(e){ return d; } }
 
+
+function applyTheme(t){
+  if(t==='light') document.documentElement.setAttribute('data-theme','light'); else document.documentElement.removeAttribute('data-theme');
+  const b=document.getElementById('themeFab'); if(b) b.textContent=(t==='light'?'🌙':'☀');
+  const sb=document.getElementById('themeSbBtn'); if(sb) sb.textContent=(t==='light'?'Switch To Dark Theme':'Switch To Light Theme');
+}
+function toggleTheme(){
+  const t=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
+  applyTheme(t); try{ localStorage.setItem('portalTheme',t); }catch(e){}
+}
+applyTheme(document.documentElement.getAttribute('data-theme')==='light'?'light':'dark');
 function save(){ /* vendors now persist via API (saveVendor/deleteVendor) — no-op kept for compatibility */ }
 function load(){ /* superseded by loadAll() after login */ }
 
@@ -5490,7 +5522,7 @@ function downloadPRQPdf(id){
       drawGridRow(doc, marginL, y, clCx, clCw, rowH);
       doc.setFontSize(8.5);
       doc.text(item.label, clCx[0]+8, y+12);
-      const val = checklist[item.key]||'N/A';
+      const val = checklist[item.key]||(Object.keys(checklist).length?'N/A':'Not Recorded');
       doc.setFont('helvetica','bold');
       doc.setTextColor(val==='Yes'?15:val==='No'?200:120, val==='Yes'?110:val==='No'?30:120, val==='Yes'?86:val==='No'?30:120);
       doc.text(val, clCx[1]+8, y+12);
@@ -6585,7 +6617,7 @@ function renderPODetail(){
       </div>
     </div>
     ${procLogHtml(po.prId)}
-    ${!fullyAuthorized?`<div style="background:var(--amber-l);border:1px solid #5a4a1a;border-radius:var(--r8);padding:10px 14px;margin-bottom:14px;font-size:12px;color:#F0C35A">This PO needs the CEO's signature before a Goods Receiving / Delivery Note or Payment Request can be raised against it. The standard path is for the Operations Manager to sign first, but a CEO signature alone is sufficient to proceed.</div>`:''}
+    ${!fullyAuthorized?`<div style="background:var(--amber-l);border:1px solid #5a4a1a;border-radius:var(--r8);padding:10px 14px;margin-bottom:14px;font-size:12px;color:var(--amber)">This PO needs the CEO's signature before a Goods Receiving / Delivery Note or Payment Request can be raised against it. The standard path is for the Operations Manager to sign first, but a CEO signature alone is sufficient to proceed.</div>`:''}
     <div class="table-shell" style="padding:18px;margin-bottom:16px">
       <div style="font-size:11px;font-weight:800;color:var(--b400);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px">Line Items</div>
       <table class="vtbl"><thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>GST %</th><th>Inc. Tax %</th><th>Amount</th></tr></thead>
@@ -6877,7 +6909,7 @@ function renderPRQDetailPage(){
     <div class="table-shell" style="padding:18px;margin-bottom:16px">
       <div style="font-size:11px;font-weight:800;color:var(--b400);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px">Supporting Documents Checklist</div>
       ${PRQ_CHECKLIST_ITEMS.map(item=>`<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--b100);font-size:12.5px">
-        <span>${item.label}</span><span style="font-weight:700;color:${checklist[item.key]==='Yes'?'var(--green-d)':checklist[item.key]==='No'?'var(--rose)':'var(--b400)'}">${checklist[item.key]||'N/A'}</span>
+        <span>${item.label}</span><span style="font-weight:700;color:${checklist[item.key]==='Yes'?'var(--green-d)':checklist[item.key]==='No'?'var(--rose)':'var(--b400)'}">${checklist[item.key]||(Object.keys(checklist).length?'N/A':'Not Recorded')}</span>
       </div>`).join('')}
     </div>
     ${pq.financeComments?`<div class="table-shell" style="padding:18px;margin-bottom:16px">
@@ -7080,7 +7112,7 @@ async function sendTestMail(){
   const to=document.getElementById('mailTestTo').value.trim()||currentUser.email;
   try{
     const r=await api('sendTestMail',{to},document.getElementById('mailTestBtn'));
-    document.getElementById('mailTestRes').innerHTML=r.ok?'<span style="color:#5DCAA5">Sent to '+escHtml(to)+' ('+escHtml(r.via)+'). Ask them to check the inbox and Junk.</span>':'<span style="color:#ff8a8a">Failed: '+escHtml(r.error)+'</span>';
+    document.getElementById('mailTestRes').innerHTML=r.ok?'<span style="color:var(--green-d)">Sent to '+escHtml(to)+' ('+escHtml(r.via)+'). Ask them to check the inbox and Junk.</span>':'<span style="color:#ff8a8a">Failed: '+escHtml(r.error)+'</span>';
     openMailStatus();
   }catch(e){ toast(e.message,'error'); }
 }
