@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Procurement Portal — RADS & AHKF</title>
+<title>Procurement Portal - RADS & AHKF</title>
 <link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <style>
@@ -683,6 +683,42 @@ select.finput option{background:#14243f;color:#e6edf7}
 .gs-empty{padding:16px;text-align:center;color:var(--b400);font-size:13px}
 @media(max-width:900px){.gsearch{order:5;flex:1 1 100%;max-width:none;margin:8px 0 0}.gs-drop{min-width:0}}
 
+/* ── Editorial look (original navy and teal kept) ── */
+:root{--serif:Cambria,Georgia,'Times New Roman',serif}
+.mw-title,.landing-title,.prh-no,.modal-title{font-family:var(--serif);font-weight:500;letter-spacing:0}
+.mw-title{font-size:32px}
+.mw-head{border-bottom:1px solid var(--b900);padding-bottom:12px}
+.mw-tile{background:transparent;border:none;border-top:2px solid var(--b900);border-radius:0;padding:10px 2px 4px}
+.mw-tile-n{font-family:var(--serif);font-weight:400;font-size:34px}
+.mw-tile.hot{border-top-color:#1D9E75}
+.table-shell{border-radius:6px;box-shadow:none}
+.modal{border-radius:8px}
+.tb-btn,.finput,.stbadge,.sb-item{border-radius:4px}
+.stbadge{letter-spacing:.02em}
+.mw-tab{border-radius:4px}
+.sb-item.active{border-left:3px solid #1D9E75;border-radius:3px}
+.sb-section-label,.mw-tile-l,.flabel{letter-spacing:.08em}
+/* ── Insights and reports ── */
+.rp-bar-wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin:6px 0 20px}
+.rp-kl{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--b400)}
+.rp-kgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rp-k{border-top:2px solid var(--b900);padding-top:6px}
+.rp-kn{font-family:var(--serif);font-size:26px;color:var(--b900)}
+.rp-brow{display:flex;align-items:center;gap:10px;margin-bottom:7px;font-size:12.5px;color:var(--b700)}
+.rp-brow span{width:96px;color:var(--b400)}.rp-brow i{display:block;height:13px;border-radius:2px;min-width:3px;max-width:240px}
+.rp-filters{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:10px 0}
+.rp-f{display:flex;flex-direction:column;gap:3px;min-width:140px}.rp-f span{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--b400)}
+.rp-count{font-size:12px;color:var(--b400);margin:4px 0 8px}
+.rp-tbl{width:100%;border-collapse:collapse;font-size:13px;color:var(--b800)}
+.rp-tbl th{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--b400);font-weight:600;padding:8px 10px 8px 0;border-bottom:1px solid var(--b900)}
+.rp-tbl td{padding:10px 10px 10px 0;border-bottom:1px solid var(--b200);vertical-align:top}
+.rp-tbl tbody tr:hover{background:var(--b50)}
+.rp-sub{font-size:11px;color:var(--b400)}
+.rp-d{font-weight:700}.rp-d.warn{color:var(--amber)}.rp-d.bad{color:var(--rose)}
+.rp-bar{display:inline-block;width:80px;height:8px;background:var(--b200);border-radius:2px;vertical-align:middle}.rp-bar i{display:block;height:8px;background:var(--green);border-radius:2px}
+@media(max-width:900px){.rp-bar-wrap{grid-template-columns:1fr}}
+@media print{.sidebar,.topbar,#themeFab,.rp-filters,.mw-tabs,.mw-head button{display:none!important}.main,.content{margin:0!important}}
+
 /* ── Light theme (toggle) ── */
 html[data-theme="light"]{
   --rads:#0F7B5C; --rads-d:#0B5E46; --rads-l:#DDF4EC; --rads-m:#1D9E75;
@@ -698,6 +734,8 @@ html[data-theme="light"]{
   --shadow-sm:0 1px 3px rgba(15,27,46,.10),0 1px 2px rgba(15,27,46,.06);
 }
 html[data-theme="light"] .modal,html[data-theme="light"] .table-shell,html[data-theme="light"] .rec-card{box-shadow:var(--shadow-sm)}
+html[data-theme="light"] .bc-link{color:#9FB2CF}html[data-theme="light"] .bc-cur{color:#fff}
+html[data-theme="light"] .mw-tab.on{background:#DDF3EA;color:#0B7A57}
 #themeFab{position:fixed;right:16px;bottom:16px;z-index:100001;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--b300);background:var(--surface);color:var(--b800);font-size:18px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}
 #themeFab:hover{border-color:var(--rads)}
 </style>
@@ -935,6 +973,9 @@ html[data-theme="light"] .modal,html[data-theme="light"] .table-shell,html[data-
       <span class="sb-item-label">My Work</span>
       <span class="sb-item-count" id="sb-mw-count">—</span>
     </div>
+    <div class="sb-item" id="sb-reports" style="display:none" onclick="showReports()">
+      <span class="sb-item-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v-4M12 15V7M17 15v-7"/></svg></span><span class="sb-item-label">Insights And Reports</span>
+    </div>
     <div class="sb-item" id="sb-home" onclick="goVendorOverview()">
       <span class="sb-item-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg></span>
       <span class="sb-item-label">Vendor Overview</span>
@@ -1115,6 +1156,7 @@ html[data-theme="light"] .modal,html[data-theme="light"] .table-shell,html[data-
 
     <!-- ══ VIEW: MY WORK ══ -->
     <div class="view" id="view-mywork"><div id="myWorkBody"></div></div>
+    <div class="view" id="view-reports"><div id="reportsBody"></div></div>
 
     <!-- ══ VIEW: MY APPROVALS (legacy, redirected to My Work) ══ -->
     <div class="view" id="view-approvals">
@@ -2762,6 +2804,128 @@ function renderMyWork(){
       <span style="flex:1"></span>${activeEntity?'':ent('all','All')+ent('RADS','RADS')+ent('AHKF','AHKF')}</div>
     <div class="mw-list">${list.length?list.map(mwRow).join(''):`<div class="mw-empty"><b>${empty[0]}</b>${empty[1]}</div>`}</div>`;
 }
+// ═══════════════════════════════
+// INSIGHTS AND REPORTS
+// ═══════════════════════════════
+function canSeeReports(){
+  if(!currentUser) return false;
+  const r=currentUser.role;
+  return ['Admin','OpsProcurement','Finance','OperationsManager','LineManager','CEO'].includes(r) || currentUser.isLineManager===true || currentUser.isLineManager==='TRUE';
+}
+const RP={report:'pending',type:'',stage:'',minDays:'',project:'',vendor:'',by:'',q:'',from:'',to:'',show:'pending'};
+const RP_DONE={PR:['Rejected','Completed','Cancelled'],RFQ:['Awarded','Cancelled'],PO:['Delivered','FullyReceived','Cancelled','Completed'],PRQ:['Paid','Rejected']};
+function rpDays(since){ const t=since?new Date(since).getTime():NaN; return isNaN(t)?0:Math.max(0,Math.floor((Date.now()-t)/86400000)); }
+function rpLabel(st){ return (STATUS_MAP[st]||[0,st])[1]; }
+function rpItems(){
+  const out=[]; const ent=activeEntity; const inEnt=x=>!ent||!x.entity||x.entity===ent;
+  const prOf=id=>purchaseRequests.find(p=>p.id===id);
+  purchaseRequests.filter(inEnt).forEach(pr=>{
+    const done=RP_DONE.PR.includes(pr.status)||pr.status==='Completed';
+    const stage=String(pr.status).indexOf('Pending')===0?('Pending '+stageLabel(pr.currentStage)):rpLabel(pr.status);
+    out.push({type:'Purchase Request',no:pr.prNumber,title:[pr.department,pr.project].filter(Boolean).join(' · ')||'Purchase request',project:pr.project||'',vendor:'',by:pr.requestorName||'',entity:pr.entity,stage:stage,since:mwLastTouch(pr.id)||pr.dateRaised,amount:Number(pr.totalEstAmount)||0,done:done,fn:`openPRDetail('${pr.id}')`,raised:pr.dateRaised});
+  });
+  rfqs.filter(inEnt).forEach(r=>{ const pr=prOf(r.prId)||{}; const done=RP_DONE.RFQ.includes(r.status);
+    out.push({type:'RFQ',no:r.rfqNumber,title:r.title||'',project:pr.project||'',vendor:'',by:pr.requestorName||'',entity:r.entity,stage:rpLabel(r.status),since:r.updatedAt||r.createdAt,amount:Number(pr.totalEstAmount)||0,done:done,fn:`openRFQDetail('${r.id}')`,raised:r.createdAt}); });
+  purchaseOrders.filter(inEnt).forEach(po=>{ const pr=prOf(po.prId)||{}; const done=RP_DONE.PO.includes(po.status);
+    out.push({type:'Purchase Order',no:po.poNumber,title:po.vendorName||'',project:pr.project||'',vendor:po.vendorName||'',by:pr.requestorName||'',entity:po.entity,stage:rpLabel(po.status),since:po.createdAt||po.issueDate,amount:Number(po.totalAmount)||0,done:done,fn:`openPODetail('${po.id}')`,raised:po.createdAt||po.issueDate}); });
+  paymentRequests.filter(q=>{ if(!ent) return true; const po=purchaseOrders.find(p=>p.id===q.poId); const pr=prOf(q.prId||(po&&po.prId)); return ((po&&po.entity)||(pr&&pr.entity)||ent)===ent; }).forEach(q=>{
+    const po=purchaseOrders.find(p=>p.id===q.poId)||{}; const pr=prOf(q.prId||po.prId)||{}; const h=prqHistory(q); const last=h.length?h[h.length-1].at:q.requestedAt; const done=RP_DONE.PRQ.includes(q.status);
+    out.push({type:'Payment Request',no:q.prqNumber,title:q.vendorName||'',project:pr.project||'',vendor:q.vendorName||'',by:pr.requestorName||emailName(q.requestedBy),entity:po.entity||pr.entity||'',stage:rpLabel(q.status),since:last,amount:Number(q.netPayable)||0,done:done,fn:`openPRQDetail('${q.id}')`,raised:q.requestedAt,paidDate:q.paidDate,voucherMonth:q.voucherMonth}); });
+  out.forEach(i=>{ i.days=rpDays(i.since); });
+  return out;
+}
+function rpFilter(items){
+  const q=gsCompact(RP.q), from=RP.from?new Date(RP.from).getTime():0, to=RP.to?new Date(RP.to).getTime()+86399999:Infinity;
+  return items.filter(i=>{
+    if(RP.show==='pending'&&i.done) return false;
+    if(RP.type&&i.type!==RP.type) return false;
+    if(RP.stage&&i.stage!==RP.stage) return false;
+    if(RP.minDays!==''&&i.days<Number(RP.minDays)) return false;
+    if(RP.project&&i.project!==RP.project) return false;
+    if(RP.vendor&&i.vendor!==RP.vendor) return false;
+    if(RP.by&&i.by!==RP.by) return false;
+    const t=i.raised?new Date(i.raised).getTime():0; if(from&&t<from) return false; if(t>to) return false;
+    if(q&&!gsCompact([i.no,i.title,i.project,i.vendor,i.by,i.stage,i.type].join(' ')).includes(q)) return false;
+    return true;
+  }).sort((a,b)=>b.days-a.days);
+}
+function showReports(){
+  if(!canSeeReports()){ showMyWork(); return; }
+  setBc([{l:'My Work',fn:'goHome()'},{l:'Insights And Reports'}]); setSbActive('sb-reports'); clearTopbar();
+  renderReports(); showView('reports');
+}
+function rpSet(k,v){ RP[k]=v; renderReports(); }
+function rpOpts(list,sel,all){ return `<option value="">${all}</option>`+list.map(x=>`<option ${x===sel?'selected':''}>${escHtml(x)}</option>`).join(''); }
+function rpSel(label,k,list,all){ return `<label class="rp-f"><span>${label}</span><select class="finput" onchange="rpSet('${k}',this.value)">${rpOpts(list,RP[k],all)}</select></label>`; }
+function rpTable(cols,rows,empty){
+  if(!rows.length) return `<div class="mw-empty"><b>Nothing Matches</b>${empty||'Change the filters and run the report again.'}</div>`;
+  return `<div style="overflow-x:auto"><table class="rp-tbl"><thead><tr>${cols.map(c=>`<th style="text-align:${c.a||'left'}">${c.h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr ${r.fn?`onclick="${r.fn}" style="cursor:pointer"`:''}>${r.cells.map((v,i)=>`<td style="text-align:${cols[i].a||'left'}">${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+let _rpCsv=[];
+function renderReports(){
+  const all=rpItems(); const uniq=k=>[...new Set(all.map(i=>i[k]).filter(Boolean))].sort();
+  const pend=all.filter(i=>!i.done);
+  const bk=[['0 To 2 Days',0,2,'var(--green)'],['3 To 7 Days',3,7,'var(--green-d)'],['8 To 14 Days',8,14,'var(--amber)'],['Over 14 Days',15,1e9,'var(--rose)']].map(b=>({l:b[0],n:pend.filter(i=>i.days>=b[1]&&i.days<=b[2]).length,c:b[3]}));
+  const mx=Math.max(1,...bk.map(b=>b.n));
+  const avg=pend.length?Math.round(pend.reduce((s,i)=>s+i.days,0)/pend.length*10)/10:0, longest=pend.length?Math.max(...pend.map(i=>i.days)):0, stuck=pend.filter(i=>i.days>14).length;
+  const kpi=(a,v,c)=>`<div class="rp-k"><div class="rp-kl">${a}</div><div class="rp-kn" ${c?`style="color:${c}"`:''}>${v}</div></div>`;
+  const reports=[['pending','Pending Items'],['vendor','Spend By Vendor'],['project','Spend By Project'],['turn','Approval Turnaround'],['paid','Payments Made By Month']];
+  let body='', head='';
+  if(RP.report==='pending'){
+    const rows=rpFilter(all); _rpCsv=[['Document','Type','Item','Project','Vendor','Requested By','Company','Waiting At','Days Waiting','Amount']].concat(rows.map(i=>[i.no,i.type,i.title,i.project,i.vendor,i.by,i.entity,i.stage,i.days,i.amount]));
+    head=`<div class="rp-filters">
+      <label class="rp-f"><span>Show</span><select class="finput" onchange="rpSet('show',this.value)"><option value="pending" ${RP.show==='pending'?'selected':''}>Pending Only</option><option value="all" ${RP.show==='all'?'selected':''}>All Records</option></select></label>
+      ${rpSel('Document','type',['Purchase Request','RFQ','Purchase Order','Payment Request'],'Any Document')}
+      ${rpSel('Waiting At','stage',[...new Set(all.filter(i=>RP.show==='all'||!i.done).map(i=>i.stage))].sort(),'Any Stage')}
+      <label class="rp-f"><span>Waiting At Least (Days)</span><input class="finput" type="number" min="0" value="${escAttr(RP.minDays)}" placeholder="0" onchange="rpSet('minDays',this.value)"></label>
+      ${rpSel('Project','project',uniq('project'),'Any Project')}
+      ${rpSel('Vendor','vendor',uniq('vendor'),'Any Vendor')}
+      ${rpSel('Requested By','by',uniq('by'),'Anyone')}
+      <label class="rp-f"><span>Raised From</span><input class="finput" type="date" value="${RP.from}" onchange="rpSet('from',this.value)"></label>
+      <label class="rp-f"><span>Raised To</span><input class="finput" type="date" value="${RP.to}" onchange="rpSet('to',this.value)"></label>
+      <label class="rp-f" style="flex:2;min-width:220px"><span>Search Any Word</span><input class="finput" id="rp_q" type="search" value="${escAttr(RP.q)}" placeholder="Document number, vendor, project, name..." onkeydown="if(event.key==='Enter')rpSet('q',this.value)" onchange="rpSet('q',this.value)"></label>
+      <button class="tb-btn" onclick="rpReset()">Clear Filters</button></div>
+      <div class="rp-count">${rows.length} Result${rows.length===1?'':'s'}</div>`;
+    body=rpTable([{h:'Document'},{h:'Item'},{h:'Project'},{h:'Requested By'},{h:'Waiting At'},{h:'Days',a:'center'},{h:'Amount',a:'right'}],
+      rows.map(i=>({fn:i.fn,cells:[`<b>${escHtml(i.no)}</b><div class="rp-sub">${i.type}${activeEntity?'':' · '+(i.entity||'')}</div>`,escHtml(i.title),escHtml(i.project||'-'),escHtml(i.by||'-'),escHtml(i.stage),`<span class="rp-d ${i.done?'':(i.days>14?'bad':i.days>7?'warn':'')}">${i.done?'-':i.days}</span>`,fmtMoney(i.amount)]})));
+  } else {
+    const df=RP.from?new Date(RP.from).getTime():0, dt=RP.to?new Date(RP.to).getTime()+86399999:Infinity;
+    head=`<div class="rp-filters"><label class="rp-f"><span>Raised From</span><input class="finput" type="date" value="${RP.from}" onchange="rpSet('from',this.value)"></label><label class="rp-f"><span>Raised To</span><input class="finput" type="date" value="${RP.to}" onchange="rpSet('to',this.value)"></label><button class="tb-btn" onclick="rpReset()">Clear Filters</button></div>`;
+    const inR=t=>{ const x=t?new Date(t).getTime():0; return x>=df&&x<=dt; };
+    const group=(arr,keyf,valf)=>{ const m={}; arr.forEach(a=>{ const k=keyf(a)||'Not Specified'; (m[k]=m[k]||{n:0,v:0}); m[k].n++; m[k].v+=valf(a); }); return Object.entries(m).sort((a,b)=>b[1].v-a[1].v); };
+    if(RP.report==='vendor'||RP.report==='project'){
+      const pos=purchaseOrders.filter(p=>(!activeEntity||p.entity===activeEntity)&&p.status!=='Cancelled'&&inR(p.createdAt||p.issueDate));
+      const g=group(pos,p=>RP.report==='vendor'?p.vendorName:(purchaseRequests.find(x=>x.id===p.prId)||{}).project,p=>Number(p.totalAmount)||0); const tot=g.reduce((s,x)=>s+x[1].v,0)||1;
+      _rpCsv=[[RP.report==='vendor'?'Vendor':'Project','Purchase Orders','Total Value','Share %']].concat(g.map(([k,x])=>[k,x.n,x.v,Math.round(x.v/tot*1000)/10]));
+      body=rpTable([{h:RP.report==='vendor'?'Vendor':'Project'},{h:'Purchase Orders',a:'center'},{h:'Total Value',a:'right'},{h:'Share',a:'center'}],g.map(([k,x])=>({cells:[escHtml(k),x.n,fmtMoney(x.v),`<span class="rp-bar"><i style="width:${Math.round(x.v/tot*100)}%"></i></span> ${Math.round(x.v/tot*1000)/10}%`]})));
+    } else if(RP.report==='turn'){
+      const rows=purchaseRequests.filter(p=>(!activeEntity||p.entity===activeEntity)&&!String(p.status).startsWith('Pending')&&p.status!=='Rejected'&&inR(p.dateRaised)).map(p=>({no:p.prNumber,by:p.requestorName,project:p.project,days:Math.max(0,Math.round((new Date(mwLastTouch(p.id)||p.dateRaised)-new Date(p.dateRaised))/86400000)),fn:`openPRDetail('${p.id}')`}));
+      const avgT=rows.length?Math.round(rows.reduce((s,r)=>s+r.days,0)/rows.length*10)/10:0;
+      _rpCsv=[['Purchase Request','Requested By','Project','Days To Approve']].concat(rows.map(r=>[r.no,r.by,r.project,r.days]));
+      head+=`<div class="rp-count">Average Time To Approve: ${avgT} Days Across ${rows.length} Requests</div>`;
+      body=rpTable([{h:'Purchase Request'},{h:'Requested By'},{h:'Project'},{h:'Days To Approve',a:'center'}],rows.sort((a,b)=>b.days-a.days).map(r=>({fn:r.fn,cells:[`<b>${escHtml(r.no)}</b>`,escHtml(r.by||'-'),escHtml(r.project||'-'),r.days]})));
+    } else {
+      const paid=paymentRequests.filter(q=>q.status==='Paid'&&inR(q.paidDate||q.requestedAt)&&(!activeEntity||(purchaseOrders.find(p=>p.id===q.poId)||{}).entity===activeEntity||!q.poId));
+      const g=group(paid,q=>q.voucherMonth||(q.paidDate?fmtDate(q.paidDate).slice(3):''),q=>Number(q.netPayable)||0);
+      _rpCsv=[['Month','Payments','Total Paid']].concat(g.map(([k,x])=>[k,x.n,x.v]));
+      body=rpTable([{h:'Month'},{h:'Payments',a:'center'},{h:'Total Paid',a:'right'}],g.map(([k,x])=>({cells:[escHtml(k),x.n,fmtMoney(x.v)]})));
+    }
+  }
+  document.getElementById('reportsBody').innerHTML=`
+    <div class="mw-head"><div><div class="mw-sub" style="text-transform:uppercase;letter-spacing:.08em;font-size:11px">${activeEntity||'All Companies'} · Pending Items And Reports</div><div class="mw-title">Insights And Reports</div></div>
+      <div style="display:flex;gap:8px"><button class="tb-btn" onclick="rpExport()">Export CSV</button><button class="tb-btn" onclick="window.print()">Print</button></div></div>
+    <div class="rp-bar-wrap"><div><div class="rp-kl" style="margin-bottom:8px">How Long Items Have Been Waiting</div>
+      ${bk.map(b=>`<div class="rp-brow"><span>${b.l}</span><i style="width:${Math.round(b.n/mx*240)}px;background:${b.c}"></i><b>${b.n}</b></div>`).join('')}</div>
+      <div class="rp-kgrid">${kpi('Pending Items',pend.length)}${kpi('Average Wait',avg+' Days')}${kpi('Longest Wait',longest+' Days')}${kpi('Stuck Over 14 Days',stuck,stuck?'var(--rose)':'')}</div></div>
+    <div class="mw-tabs" style="margin-top:6px">${reports.map(r=>`<button class="mw-tab ${RP.report===r[0]?'on':''}" onclick="rpSet('report','${r[0]}')">${r[1]}</button>`).join('')}</div>
+    ${head}${body}`;
+}
+function rpReset(){ Object.assign(RP,{type:'',stage:'',minDays:'',project:'',vendor:'',by:'',q:'',from:'',to:'',show:'pending'}); renderReports(); }
+function rpExport(){
+  const csv=_rpCsv.map(r=>r.map(c=>'"'+String(c==null?'':c).replace(/"/g,'""')+'"').join(',')).join('\r\n');
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob(['﻿'+csv],{type:'text/csv'})); a.download='report-'+new Date().toISOString().slice(0,10)+'.csv'; a.click();
+}
+
 function showMyWork(){
   setBc([{l:'My Work'}]); setSbActive('sb-mywork'); clearTopbar();
   renderMyWork(); showView('mywork');
@@ -2862,6 +3026,7 @@ function setupShell(){
   document.getElementById('appShell').style.display='flex';
   document.getElementById('sbUserName').textContent = currentUser.name;
   document.getElementById('sbUserRole').textContent = roleLabel(currentUser.role)+' · '+currentUser.entity;
+  document.getElementById('sb-reports').style.display=canSeeReports()?'':'none';
   if(currentUser.role==='Admin'){
     document.getElementById('sb-admin-label').style.display='';
     document.getElementById('sb-admin').style.display='';
